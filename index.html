@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Barakah Prayer MY</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0f2027">
+</head>
+
+<body>
+
+<div id="splash">
+<h1>🕌 Barakah Prayer</h1>
+<p>Loading...</p>
+</div>
+
+<div class="container">
+
+<section id="home" class="screen active">
+<div class="main-hero">
+<div class="hero-content">
+
+<h1 class="headline">Barakah Prayer MY</h1>
+<p class="subtitle">Peace • Prayer • Barakah</p>
+
+<div class="date-box">
+<p id="gregorianDate"></p>
+<p id="hijriDate"></p>
+</div>
+
+<h2 id="countdown"></h2>
+
+<div class="prayer-list">
+<div class="prayer-card" id="FajrCard">Fajr <b id="fajr"></b></div>
+<div class="prayer-card" id="DhuhrCard">Dhuhr <b id="dhuhr"></b></div>
+<div class="prayer-card" id="AsrCard">Asr <b id="asr"></b></div>
+<div class="prayer-card" id="MaghribCard">Maghrib <b id="maghrib"></b></div>
+<div class="prayer-card" id="IshaCard">Isha <b id="isha"></b></div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="qibla" class="screen">
+<h2>Qibla Direction</h2>
+<div id="needle"></div>
+<p id="qiblaAngle"></p>
+</section>
+
+<section id="calendar" class="screen">
+<h2 id="monthTitle"></h2>
+<div id="calendarGrid"></div>
+</section>
+
+</div>
+
+<nav class="bottom-nav">
+<button onclick="showScreen('home')">🏠</button>
+<button onclick="showScreen('qibla')">🧭</button>
+<button onclick="showScreen('calendar')">📅</button>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>
